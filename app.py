@@ -24,8 +24,7 @@ def predict(img):
     return model.predict(arr, verbose=0)[0]
 
 st.title("🌾 Paddy Disease Checker")
-st.caption("Practice model trained on Tamil Nadu paddy leaf photos. "
-           "Not a substitute for an agriculture officer or KVK.")
+st.caption("Practice model trained on Tamil Nadu paddy leaf photos. data collected by Manonmaniam Sundaranar University.")
 
 source = st.radio("Photo source", ["Upload a photo", "Use camera"], horizontal=True)
 if source == "Upload a photo":
